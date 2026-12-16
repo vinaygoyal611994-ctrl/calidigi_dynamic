@@ -7292,6 +7292,8 @@ table { width: 100%; }
   color: var(--gray-700);
   margin: 0;
   font-style: italic;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 /* Sections */
@@ -7314,8 +7316,20 @@ table { width: 100%; }
   line-height: 1.85;
   color: var(--gray-600);
   margin-bottom: 18px;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 .bd-section p:last-child { margin-bottom: 0; }
+.bd-code {
+  font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', monospace;
+  font-size: 0.875em;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 2px 7px;
+  border-radius: 4px;
+  word-break: break-all;
+  overflow-wrap: break-word;
+}
 .bd-inline-link {
   color: var(--orange);
   text-decoration: underline;
@@ -7335,6 +7349,8 @@ table { width: 100%; }
   line-height: 1.8;
   color: rgba(255,255,255,0.85);
   margin: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 /* ── Sidebar ── */

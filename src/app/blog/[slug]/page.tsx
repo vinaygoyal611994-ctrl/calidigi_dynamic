@@ -45,14 +45,20 @@ export async function generateMetadata({
 
 /* ── Inline link parser: [text](/path) → <Link> ── */
 function RichParagraph({ text }: { text: string }) {
-  const regex = /\[([^\]]+)\]\(([^)]+)\)/g
+  const regex = /(`([^`]+)`|\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)]+)\))/g
   const nodes: React.ReactNode[] = []
   let last = 0
   let match: RegExpExecArray | null
   let key = 0
   while ((match = regex.exec(text)) !== null) {
     if (match.index > last) nodes.push(text.slice(last, match.index))
-    nodes.push(<Link key={key++} href={match[2]} className="bd-inline-link">{match[1]}</Link>)
+    if (match[2] !== undefined) {
+      nodes.push(<code key={key++} className="bd-code">{match[2]}</code>)
+    } else if (match[3] !== undefined) {
+      nodes.push(<strong key={key++}>{match[3]}</strong>)
+    } else {
+      nodes.push(<Link key={key++} href={match[5]} className="bd-inline-link">{match[4]}</Link>)
+    }
     last = regex.lastIndex
   }
   if (last < text.length) nodes.push(text.slice(last))
