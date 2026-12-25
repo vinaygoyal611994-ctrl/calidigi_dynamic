@@ -267,6 +267,47 @@ export const SERVICES: ServiceDetail[] = [
     ctaDesc: 'Tell us your growth goals and current situation. We will design an integrated digital growth strategy built specifically for your business — with clear priorities, timelines, and expected outcomes.',
     relatedSlugs: ['local-seo', 'digital-marketing', 'ai-automation'],
   },
+  {
+    slug: 'lead-generation',
+    name: 'Lead Generation',
+    icon: 'fa-funnel-dollar',
+    metaTitle: 'Lead Generation Services California | Qualified Leads for Small Businesses | Calidigi',
+    metaDescription: 'Calidigi builds lead generation systems for California small businesses — combining local SEO, Google Ads, landing pages, and AI follow-up automation to deliver consistent, qualified leads. Free lead audit available.',
+    h1: 'Lead Generation Services for California Small Businesses | Calidigi',
+    heroBadge: 'Lead Generation Services',
+    heroHeading: 'A Consistent Pipeline of\nQualified Local Leads',
+    heroSub: 'Lead Generation for California Service Businesses',
+    heroDesc: 'Most small businesses get leads unpredictably — a good week of referrals, then nothing. We build end-to-end lead generation systems for California businesses that combine the right channels (local SEO, Google Ads, landing pages, retargeting) with automation that captures and follows up on every inquiry before it goes cold.',
+    heroStats: [
+      { num: '5min', label: 'Avg Lead Response Time' },
+      { num: '3×', label: 'Avg Lead-to-Customer Rate' },
+      { num: '150+', label: 'California Businesses Helped' },
+      { num: '24/7', label: 'Lead Capture Coverage' },
+    ],
+    features: [
+      { icon: 'fa-magnifying-glass', title: 'Local SEO Lead Generation', desc: 'Rank in Google Maps and local search for the keywords your best customers search — generating a steady stream of high-intent organic leads without ongoing ad spend.' },
+      { icon: 'fa-bullhorn', title: 'Google Ads for Immediate Lead Flow', desc: 'Intent-driven Google Search campaigns that reach customers actively searching for your service — with dedicated landing pages that convert clicks into qualified inquiries.' },
+      { icon: 'fa-file-lines', title: 'High-Converting Landing Pages', desc: 'Purpose-built landing pages for each service and location, designed around a single conversion goal — with the trust signals, copy, and layout that turn visitors into leads.' },
+      { icon: 'fa-arrows-rotate', title: 'Retargeting Campaigns', desc: 'Bring back the 95% of website visitors who didn\'t contact you the first time — with targeted ads on Google, Facebook, and Instagram that keep your business in front of warm prospects.' },
+      { icon: 'fa-robot', title: 'AI Lead Follow-Up Automation', desc: 'Every new lead gets an instant, personalized response — text, email, or both — within minutes of inquiry, before they book with a competitor. Automated qualification, follow-up sequences, and CRM sync included.' },
+      { icon: 'fa-chart-bar', title: 'Lead Tracking & Attribution', desc: 'Know exactly where every lead came from, how many are converting, and what your cost per qualified lead is across every channel — not just overall traffic numbers.' },
+    ],
+    process: [
+      { n: '01', title: 'Audit', desc: 'Analyze your current lead flow, existing channels, website conversion rate, and competitor lead capture strategy to identify the fastest improvement opportunities.' },
+      { n: '02', title: 'Build', desc: 'Design and implement the lead generation system: optimized landing pages, campaign setup, tracking configuration, and lead follow-up automation.' },
+      { n: '03', title: 'Launch', desc: 'Go live across all configured channels with proper tracking in place. Monitor lead quality, cost per lead, and conversion rate from day one.' },
+      { n: '04', title: 'Optimize', desc: 'Review lead source data monthly, refine campaigns and landing pages based on what converts, and expand to additional channels as the system matures.' },
+    ],
+    faqs: [
+      { q: 'How quickly can a lead generation campaign start producing leads?', a: 'Google Ads campaigns typically generate initial leads within 3–5 days of launch, once the campaign is configured and the landing page is live. Local SEO lead generation takes longer — meaningful organic lead flow typically begins at 60–90 days and compounds over 6–12 months. We typically run both channels simultaneously so you have immediate paid lead flow while building long-term organic lead generation in parallel.' },
+      { q: 'What is the typical cost per lead for California small businesses?', a: 'Cost per lead varies significantly by industry and competition level. Home services (HVAC, pest control, roofing) typically see $50–$150 per qualified lead through Google Ads in California. Legal and medical categories can run $100–$300 per qualified lead. Local SEO leads — once the rankings are established — have a near-zero ongoing cost per lead, which is why the blend of paid and organic is the highest-ROI lead generation strategy for most California businesses.' },
+      { q: 'What is the difference between lead generation and digital marketing?', a: 'Digital marketing is the broader set of activities — building brand awareness, SEO, content, social media, email. Lead generation is the specific discipline focused on converting that reach into measurable inquiries and contacts. We treat them as connected but distinct: digital marketing builds the audience and authority; lead generation converts that audience into leads that your team can close into customers.' },
+      { q: 'How do you ensure the leads are actually qualified?', a: 'Lead qualification starts with channel and targeting selection — appearing in Google search results for specific service-and-location terms filters for high-intent searchers, not casual browsers. Landing pages with specific service content and clear contact thresholds further filter for genuine prospects. AI-powered qualification can then pre-screen leads before they reach your team — asking qualifying questions via text or chat before booking a call or visit.' },
+    ],
+    ctaHeading: 'Ready to Build a Consistent Lead Pipeline?',
+    ctaDesc: 'Tell us your service, your California location, and your monthly lead goal. We will audit your current lead sources and show you exactly what a properly built lead generation system looks like for your specific business.',
+    relatedSlugs: ['digital-marketing', 'local-seo', 'ai-automation'],
+  },
 ]
 
 export function getServiceBySlug(slug: string): ServiceDetail | undefined {
