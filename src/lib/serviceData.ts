@@ -29,7 +29,7 @@ export const SERVICES: ServiceDetail[] = [
     heroBadge: 'Local SEO Services California',
     heroHeading: 'Top of Google Maps\nGet More Local Customers',
     heroSub: 'Local SEO Company, Agency & Google Business Profile Optimization for California Businesses',
-    heroDesc: 'When local customers search for your services, they should find you — not your competitors. Calidigi is a local SEO company providing complete local search engine optimization and Google Maps management for California businesses across Los Angeles, San Francisco, San Diego, Sacramento, San Jose, Fresno, and 100+ California cities. More visibility. More calls. More revenue.',
+    heroDesc: 'When local customers search for your services, they should find you — not your competitors. Calidigi is a local SEO company providing complete local search engine optimization and Google Maps management for California businesses across [Los Angeles](/locations/los-angeles), [San Francisco](/locations/san-francisco), [San Diego](/locations/san-diego), [Sacramento](/locations/sacramento), [San Jose](/locations/san-jose), [Fresno](/locations/fresno), and 100+ California cities. More visibility. More calls. More revenue.',
     heroStats: [
       { num: '3×', label: 'More Map Pack Clicks' },
       { num: '100+', label: 'CA Cities Served' },
