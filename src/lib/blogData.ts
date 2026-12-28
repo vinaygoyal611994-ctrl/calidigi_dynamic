@@ -30,7 +30,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     category: 'Local SEO',
     catSlug: 'local-seo',
     tags: ['multi-location SEO', 'location pages SEO', 'duplicate content local SEO', 'multi-location business online presence', 'local SEO for multiple locations', 'location page strategy', 'multi-location website structure', 'California multi-location business', 'local SEO California', 'location-specific content'],
-    date: 'Dec 28, 2026',
+    date: 'Dec 29, 2026',
     readTime: '11 min',
     bg: 'bb-local',
     icon: 'fa-signs-post',
